@@ -3,7 +3,7 @@
 
 ## About me
 
-Hi, I'm Ludka, a software developer passionate about building functional, maintainable and meaningful digital solutions.
+Hey there, I'm Ludka, a software developer passionate about building functional, maintainable and meaningful digital solutions.
 
 Beyond software development, I'm fascinated by robotics, humanoid robots, artificial intelligence, smart glasses, wearable technology and emerging innovations. I'm particularly interested in the future of human-technology interaction and how intelligent systems can transform our everyday lives.
 
@@ -27,6 +27,25 @@ Beyond software development, I'm fascinated by robotics, humanoid robots, artifi
 ![SQL](https://img.shields.io/badge/SQL-30234D?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-30234D?style=for-the-badge&logo=git&logoColor=C4B5FD)
 ![GitHub](https://img.shields.io/badge/GitHub-30234D?style=for-the-badge&logo=github&logoColor=C4B5FD)
+
+## 🧠 Generative AI & AI Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-30234D?style=for-the-badge&logo=langchain&logoColor=C4B5FD)
+![LangGraph](https://img.shields.io/badge/LangGraph-30234D?style=for-the-badge&logo=langgraph&logoColor=C4B5FD)
+![RAG](https://img.shields.io/badge/RAG-30234D?style=for-the-badge)
+![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-30234D?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-30234D?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-30234D?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-30234D?style=for-the-badge&logo=ollama&logoColor=C4B5FD)
+![Pinecone](https://img.shields.io/badge/Pinecone-30234D?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-30234D?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-30234D?style=for-the-badge)
+![Tavily](https://img.shields.io/badge/Tavily-30234D?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-30234D?style=for-the-badge&logo=streamlit&logoColor=C4B5FD)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-30234D?style=for-the-badge)
+![Context Engineering](https://img.shields.io/badge/Context_Engineering-30234D?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-30234D?style=for-the-badge)
+![uv](https://img.shields.io/badge/uv-30234D?style=for-the-badge&logo=uv&logoColor=C4B5FD)
 
 ## Areas of interest
 
